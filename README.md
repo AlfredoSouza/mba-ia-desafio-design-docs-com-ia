@@ -103,8 +103,6 @@ As seções exigidas pelo enunciado foram usadas como estrutura. Não foi fornec
 
 ## Publicação e entrega
 
-O formato exigido pela plataforma é um **fork público deste repositório**, contendo este README e os documentos. A área de entrega recebe a URL completa do fork, incluindo `https://`.
-
-Repositório de entrega: [AlfredoSouza/mba-ia-desafio-design-docs-com-ia](https://github.com/AlfredoSouza/mba-ia-desafio-design-docs-com-ia).
+O formato exigido pela plataforma é um **fork público deste repositório**, contendo este README e os documentos. A área de entrega recebe a URL completa do fork, incluindo `https://github.com/AlfredoSouza/mba-ia-desafio-design-docs-com-ia`.
 
 Para submeter o desafio, inserir a URL completa desse fork na área de entrega da plataforma Full Cycle. Publicar no GitHub e enviar na plataforma são etapas distintas; a publicação não realiza a submissão automaticamente.
